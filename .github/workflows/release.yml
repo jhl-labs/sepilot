@@ -57,7 +57,7 @@ jobs:
         id: source-token
         uses: actions/create-github-app-token@v3
         with:
-          app-id: ${{ vars.SEPILOT_SOURCE_APP_ID }}
+          client-id: ${{ vars.SEPILOT_SOURCE_CLIENT_ID }}
           private-key: ${{ secrets.SEPILOT_SOURCE_APP_PRIVATE_KEY }}
           owner: ${{ env.SOURCE_OWNER }}
           repositories: ${{ env.SOURCE_REPO }}
@@ -137,7 +137,7 @@ jobs:
         id: source-token
         uses: actions/create-github-app-token@v3
         with:
-          app-id: ${{ vars.SEPILOT_SOURCE_APP_ID }}
+          client-id: ${{ vars.SEPILOT_SOURCE_CLIENT_ID }}
           private-key: ${{ secrets.SEPILOT_SOURCE_APP_PRIVATE_KEY }}
           owner: ${{ env.SOURCE_OWNER }}
           repositories: ${{ env.SOURCE_REPO }}
@@ -197,7 +197,7 @@ jobs:
         id: source-token
         uses: actions/create-github-app-token@v3
         with:
-          app-id: ${{ vars.SEPILOT_SOURCE_APP_ID }}
+          client-id: ${{ vars.SEPILOT_SOURCE_CLIENT_ID }}
           private-key: ${{ secrets.SEPILOT_SOURCE_APP_PRIVATE_KEY }}
           owner: ${{ env.SOURCE_OWNER }}
           repositories: ${{ env.SOURCE_REPO }}
@@ -266,7 +266,7 @@ jobs:
         id: source-token
         uses: actions/create-github-app-token@v3
         with:
-          app-id: ${{ vars.SEPILOT_SOURCE_APP_ID }}
+          client-id: ${{ vars.SEPILOT_SOURCE_CLIENT_ID }}
           private-key: ${{ secrets.SEPILOT_SOURCE_APP_PRIVATE_KEY }}
           owner: ${{ env.SOURCE_OWNER }}
           repositories: ${{ env.SOURCE_REPO }}
