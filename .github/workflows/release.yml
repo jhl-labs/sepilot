@@ -321,6 +321,16 @@ jobs:
             release-assets/install/install.sh \
             release-assets/install/install.ps1
 
+          desktop_windows="$(find release-assets/windows -maxdepth 1 -type f -name '*.exe' -print -quit)"
+          if [ -n "$desktop_windows" ]; then
+            mv "$desktop_windows" release-assets/windows/sepilot-desktop-windows-x64.exe
+          fi
+
+          desktop_linux="$(find release-assets/linux -maxdepth 1 -type f -name '*.AppImage' -print -quit)"
+          if [ -n "$desktop_linux" ]; then
+            mv "$desktop_linux" release-assets/linux/sepilot-desktop-linux-x64.AppImage
+          fi
+
           find release-assets -type f \
             ! -name checksums.txt \
             ! -name release-manifest.json \
